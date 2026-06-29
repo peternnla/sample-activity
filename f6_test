@@ -1,1 +1,3 @@
 Create a new file named f6_activity.txt and write a short paragraph (3–5 sentences) explaining why version control is important in collaborative projects.
+Stage and commit the changes on the feature-update branch.
+Switch back to the main branch and merge the feature-update branch into main.
